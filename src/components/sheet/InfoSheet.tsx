@@ -43,6 +43,7 @@ const InfoSheet = forwardRef<InfoSheetHandle, Props>(function InfoSheet({ lightI
         lastFactRef.current = next;
         setFact(next);
         setOpenCount((n) => n + 1);
+        setPresented(true);
         modalRef.current?.present();
       },
       dismiss: () => modalRef.current?.dismiss(),
@@ -85,7 +86,7 @@ const InfoSheet = forwardRef<InfoSheetHandle, Props>(function InfoSheet({ lightI
         appearsOnIndex={0}
         disappearsOnIndex={-1}
         pressBehavior="close"
-        style={[props.style]}
+        style={[props.style, styles.scrim]}
         opacity={0.5}
       />
     ),
@@ -120,7 +121,7 @@ const InfoSheet = forwardRef<InfoSheetHandle, Props>(function InfoSheet({ lightI
               <Text style={styles.factText}>{fact}</Text>
             </Animated.View>
             <Animated.View entering={entering(2 * motion.staggerMs)} style={styles.center}>
-              <UrgencyGauge value={answer.urgency} tone={answer.tone} delayMs={0} />
+              <UrgencyGauge value={answer.urgency} tone={answer.tone} delayMs={2 * motion.staggerMs} />
             </Animated.View>
           </View>
         ) : null}
@@ -137,6 +138,7 @@ const styles = StyleSheet.create({
     borderTopLeftRadius: shape.extraLarge,
     borderTopRightRadius: shape.extraLarge,
   },
+  scrim: { backgroundColor: colors.scrim },
   indicator: { backgroundColor: colors.onSurfaceVariant },
   content: {
     paddingHorizontal: space(3),
