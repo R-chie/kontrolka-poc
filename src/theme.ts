@@ -51,6 +51,17 @@ export const shape = {
 
 export const touchTarget = 48;
 
+export const stateOpacity = {
+  pressed: 0.1,
+  disabledContainer: 0.12,
+  disabledContent: 0.38,
+} as const;
+
+export const withAlpha = (hex: string, opacity: number) =>
+  `${hex}${Math.round(opacity * 255)
+    .toString(16)
+    .padStart(2, '0')}`;
+
 export const motion = {
   sheetSpring: { damping: 80, stiffness: 500, mass: 1, overshootClamping: false },
   sheetReduced: { duration: 120, reduceMotion: ReduceMotion.Never },
