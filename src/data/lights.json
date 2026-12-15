@@ -1,0 +1,73 @@
+{
+  "lights": [
+    {
+      "id": "oil",
+      "name": "Ciśnienie oleju",
+      "lamp": "red",
+      "hasModes": false,
+      "answers": {
+        "steady": {
+          "headline": "STOP",
+          "detail": "Zatrzymaj się bezpiecznie i natychmiast wyłącz silnik.",
+          "tone": "critical",
+          "urgency": 1
+        }
+      },
+      "facts": [
+        "Bez ciśnienia oleju silnik może się poważnie uszkodzić już po kilku minutach jazdy.",
+        "Kontrolka oleju mówi o ciśnieniu, nie o poziomie. Pełna miska nie znaczy, że wszystko jest w porządku.",
+        "Kontrolka oleju zapala się na chwilę przy każdym uruchomieniu auta. To test żarówki, nie usterka.",
+        "Olej silnikowy pracuje w temperaturze ponad 100°C i z czasem traci lepkość.",
+        "Wymiana oleju jest dużo tańsza niż remont silnika po zatarciu."
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Silnik",
+      "lamp": "amber",
+      "hasModes": true,
+      "answers": {
+        "steady": {
+          "headline": "Możesz jechać ostrożnie",
+          "detail": "Unikaj dużych obciążeń i umów serwis jak najszybciej.",
+          "tone": "caution",
+          "urgency": 0.5
+        },
+        "blinking": {
+          "headline": "Zwolnij i zatrzymaj się",
+          "detail": "Miganie oznacza poważną usterkę, najczęściej wypadanie zapłonów. Nie przyspieszaj.",
+          "tone": "critical",
+          "urgency": 0.85
+        }
+      },
+      "facts": [
+        "Migająca kontrolka silnika często oznacza, że niespalone paliwo trafia do katalizatora i może go przegrzać.",
+        "Kontrolka silnika zapala się po wykryciu usterki przez system diagnostyczny OBD.",
+        "Luźny korek wlewu paliwa potrafi zapalić kontrolkę silnika.",
+        "Kod usterki można odczytać tanim czytnikiem OBD podłączonym pod kierownicą.",
+        "Od 2001 roku diagnostyka OBD jest obowiązkowa w nowych samochodach benzynowych w UE."
+      ]
+    },
+    {
+      "id": "tyres",
+      "name": "Ciśnienie w oponach",
+      "lamp": "amber",
+      "hasModes": false,
+      "answers": {
+        "steady": {
+          "headline": "Sprawdź ciśnienie",
+          "detail": "Na najbliższej stacji sprawdź ciśnienie i dopompuj opony.",
+          "tone": "caution",
+          "urgency": 0.35
+        }
+      },
+      "facts": [
+        "Ciśnienie w oponach spada o około 0,1 bara na każde 10°C spadku temperatury.",
+        "Zbyt niskie ciśnienie zwiększa zużycie paliwa i wydłuża drogę hamowania.",
+        "Od listopada 2014 roku każde nowe auto osobowe w UE musi mieć system TPMS.",
+        "Ciśnienie mierzy się na zimnych oponach, przed dłuższą jazdą.",
+        "Właściwe ciśnienie dla Twojego auta znajdziesz na naklejce w drzwiach kierowcy lub klapce wlewu paliwa."
+      ]
+    }
+  ]
+}
