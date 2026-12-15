@@ -22,6 +22,7 @@ function Home() {
   const showModes = selected ? getLight(selected).hasModes : false;
 
   const handleSelect = (id: LightId) => {
+    if (id === selected) return;
     setSelected(id);
     tapFeedback(resolveAnswer(id, engineMode).tone);
   };
