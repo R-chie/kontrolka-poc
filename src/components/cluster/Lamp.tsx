@@ -28,7 +28,6 @@ type Props = {
 
 const CELL = space(9);
 const ICON = space(5);
-const FADE_MS = 150;
 
 const icons = { oil: OilIcon, engine: EngineIcon, tyres: TyreIcon } as const;
 
@@ -61,7 +60,7 @@ export default function Lamp({
         -1,
       );
     } else {
-      opacity.value = withTiming(lit ? 1 : 0, { duration: FADE_MS });
+      opacity.value = withTiming(lit ? 1 : 0, { duration: motion.lampFadeMs });
     }
   }, [lit, flashes, reducedMotion, opacity]);
 

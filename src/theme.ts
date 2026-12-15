@@ -55,6 +55,7 @@ export const stateOpacity = {
   pressed: 0.1,
   disabledContainer: 0.12,
   disabledContent: 0.38,
+  scrim: 0.32,
 } as const;
 
 export const withAlpha = (hex: string, opacity: number) =>
@@ -68,5 +69,6 @@ export const motion = {
   gaugeSpring: { damping: 12, stiffness: 120, mass: 1 },
   staggerMs: 80,
   bulbCheckMs: 1000,
+  lampFadeMs: 150,
   blinkHalfPeriodMs: 450,
 } as const;

@@ -13,7 +13,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { getLight, type Answer, type LightId } from '../../data/lights';
 import { sheetCloseFeedback, sheetOpenFeedback } from '../../lib/haptics';
 import { pickFact } from '../../lib/pickFact';
-import { colors, motion, shape, space, type } from '../../theme';
+import { colors, motion, shape, space, stateOpacity, type } from '../../theme';
 import PartIllustration from './PartIllustration';
 import UrgencyGauge from './UrgencyGauge';
 
@@ -87,7 +87,7 @@ const InfoSheet = forwardRef<InfoSheetHandle, Props>(function InfoSheet({ lightI
         disappearsOnIndex={-1}
         pressBehavior="close"
         style={[props.style, styles.scrim]}
-        opacity={0.5}
+        opacity={stateOpacity.scrim}
       />
     ),
     [],
