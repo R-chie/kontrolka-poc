@@ -11,6 +11,10 @@ The key idea: **the same light can mean different things**. A steady engine ligh
 | Engine (yellow) | Miga (flashing) | Zwolnij i zatrzymaj się | critical |
 | Tyre pressure (yellow) | – | Sprawdź ciśnienie | caution |
 
+## Demo
+
+[Screen recording from the Android emulator](docs/demo.mp4)
+
 ## Features
 
 - **Dashboard cluster.** A dark instrument panel with three hand-drawn ISO-style SVG symbols.
